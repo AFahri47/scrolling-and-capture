@@ -2,7 +2,7 @@
 
 A lightweight Manifest V3 browser extension for Chrome, Edge, and Brave that lets you capture and save high-resolution frames from scrolling video feeds such as **TikTok**, **Instagram Reels**, **YouTube Shorts**, **X (Twitter)**, **Facebook**, and any standard HTML5 `<video>`.
 
-![ScrollFrame Preview](store-assets/store-screenshot-1280x800.png)
+![ScrollFrame Preview](assets/store-screenshot-1280x800.png)
 
 ## Features
 
