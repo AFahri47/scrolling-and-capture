@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ScrollFrame</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="logo-wrap">
+        <img src="icons/icon48.png" alt="ScrollFrame" class="logo" />
+        <div>
+          <h1>ScrollFrame</h1>
+          <p class="subtitle">Save frames from TikTok, Reels &amp; Shorts</p>
+        </div>
+      </div>
+    </header>
+
+    <button id="captureNowBtn" class="primary-btn" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+        <circle cx="12" cy="13" r="4"/>
+      </svg>
+      <span>Save Active Video Frame</span>
+    </button>
+    <p id="statusMsg" class="status-msg"></p>
+
+    <div class="divider"></div>
+
+    <div class="settings">
+      <label class="toggle-row">
+        <span>Show floating button on video</span>
+        <input type="checkbox" id="showButton" />
+      </label>
+
+      <label class="toggle-row">
+        <span>Ask where to save ("Save as...")</span>
+        <input type="checkbox" id="saveAs" />
+      </label>
+
+      <div class="input-block">
+        <label for="saveFolder">Save folder (inside Downloads)</label>
+        <input
+          type="text"
+          id="saveFolder"
+          placeholder="ScrollFrame"
+          spellcheck="false"
+        />
+        <span class="hint">Saved to: Downloads/<strong id="folderPreview">ScrollFrame</strong>/</span>
+      </div>
+
+      <div class="select-row">
+        <label for="format">Image format</label>
+        <select id="format">
+          <option value="png">PNG (Lossless)</option>
+          <option value="jpeg">JPEG (Smaller)</option>
+          <option value="webp">WebP</option>
+        </select>
+      </div>
+
+      <div class="select-row">
+        <label for="buttonPosition">Button position</label>
+        <select id="buttonPosition">
+          <option value="top-right">Top Right</option>
+          <option value="top-left">Top Left</option>
+          <option value="bottom-right">Bottom Right</option>
+          <option value="bottom-left">Bottom Left</option>
+        </select>
+      </div>
+    </div>
+
+    <footer class="footer">
+      Tip: You can also right-click any video and choose <strong>Save video frame as...</strong>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
